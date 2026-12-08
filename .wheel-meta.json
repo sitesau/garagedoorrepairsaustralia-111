@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1150,
+  "structure": "umbrella",
+  "slug": "garagedoorrepairsaustralia-111",
+  "project": "garage-door-repairs-red-flags-787b470f16e1d82bb4610f8a5a5b1f149",
+  "parent_t1_ref": "garagedoorrepairsaustralia-155",
+  "node_role": "feeder",
+  "money_target": "garagedoorrepairsaustralia.com.au",
+  "primary_kw": "garage door repairs red flags",
+  "intended_url": "https://sites-e470-2.web.app/garage-door-repairs-red-flags-787b470f16e1d82bb4610f8a5a5b1f149/",
+  "tier": "T2",
+  "writeback_nonce": "c36ddd35f9705391",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/garage-door-repairs-02a495c3095da41b67e670b9b2878caf8a119668/",
+      "anchor": "garage door repairs",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
